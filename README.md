@@ -94,3 +94,9 @@ Because Qdrant holds the vector index, do not deploy it as an ephemeral containe
 3. Confirm the Streamlit app can reach the backend.
 4. Make sure the Qdrant volume is persistent.
 5. Verify PDF uploads work end to end before opening the app publicly.
+
+
+<img width="1590" height="827" alt="image" src="https://github.com/user-attachments/assets/d1a0a18a-22ae-4b7b-a59b-05ac2797fafe" />
+<img width="896" height="822" alt="image" src="https://github.com/user-attachments/assets/f87db5ec-2d17-42ba-8d8b-3b748cf94dfd" />
+<img width="1536" height="830" alt="image" src="https://github.com/user-attachments/assets/277303c3-efd5-470c-9757-a040ab7b5633" />
+
